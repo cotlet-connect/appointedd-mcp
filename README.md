@@ -170,7 +170,7 @@ As an API endpoint: Yes. Save the clash check as an endpoint in Cotlet and call 
 
 #### Can ChatGPT or Claude compare my Appointedd staff hours with their Google Calendar blocks and list bookings inside blocked time?
 
-Partly. Appointedd has its own timing rules for working hours. With Cotlet, ChatGPT or Claude reads each person's hours and bookings in Appointedd and their blocks in Google Calendar, signed in in the same Cloud Browser, and lists the days where a booking falls in a blocked time.
+Yes. Appointedd has its own timing rules for working hours. With Cotlet, ChatGPT or Claude reads each person's hours and bookings in Appointedd and their blocks in Google Calendar, signed in in the same Cloud Browser, and gives you a list of the days where a booking falls in a blocked time. It only reads.
 
 Ask your agent: "Compare each Appointedd staff member's working hours with their Google Calendar blocks and list days where bookings fall inside a blocked time."
 
